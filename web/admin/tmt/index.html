@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BWD Bus Admin Panel – TMT</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../auth.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+</head>
+<body class="locked">
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo has-img"><img data-bwd-logo alt="BWD Bus logo" referrerpolicy="no-referrer"></div>
+      <div class="brand-name">BWD Bus</div>
+      <div class="brand-sub">TMT Admin Panel</div>
+    </div>
+
+    <nav id="nav">
+      <button data-page="dashboard" class="nav-item active"><i data-lucide="home"></i>Dashboard</button>
+      <button data-page="buses" class="nav-item"><i data-lucide="bus-front"></i>Bus Management</button>
+      <button data-page="schedules" class="nav-item"><i data-lucide="clock-3"></i>Schedules</button>
+      <button data-page="routes" class="nav-item"><i data-lucide="map"></i>Routes</button>
+      <button data-page="notices" class="nav-item"><i data-lucide="bell"></i>Notices & Alerts</button>
+      <button data-page="activity" class="nav-item"><i data-lucide="file-text"></i>Activity Log</button>
+      <button data-page="profile" class="nav-item"><i data-lucide="user"></i>Admin Profile</button>
+    </nav>
+
+    <button class="logout" id="logoutBtn"><i data-lucide="log-out"></i>Logout</button>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="title-wrap">
+        <button class="menu-btn" id="menuBtn"><i data-lucide="menu"></i></button>
+        <div>
+          <h1 id="pageTitle">Dashboard</h1>
+          <p id="pageSubtitle">Welcome back, Admin!</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <div class="date" id="todayDate"><i data-lucide="calendar-days"></i>Today</div>
+        <div class="divider"></div>
+        <div class="admin"><span class="avatar"><i data-lucide="user"></i></span><b>Admin</b><i data-lucide="chevron-down"></i></div>
+      </div>
+    </header>
+
+    <section id="content" class="content"></section>
+    <footer>Note: This is a demo admin panel. Data shown here is for reference only. &nbsp;&nbsp; <b>BWD Bus Admin Panel</b> &nbsp;|&nbsp; v1.0</footer>
+  </main>
+</div>
+
+<div id="toast" class="toast"></div>
+<script src="../auth-config.js"></script>
+<script src="../auth.js"></script>
+<script>BWDAuth.guard(["data.js","app.js"]);</script>
+</body>
+</html>
