@@ -198,3 +198,66 @@ The application reads the bundled JSON data to display matching route informatio
 **Transport Services:** ST, TMT and KDMT
 
 **Supported Languages:** English, Hindi and Marathi
+
+
+---
+
+## Application Screenshots
+
+### 1. Welcome and Language Selection
+
+Users can select English, Hindi, or Marathi when opening the application. They can also change their preferred language later through Settings.
+
+![Welcome and Language Selection](screenshots/welcome-LanguageSelection-screen.jpeg)
+
+### 2. Transport Selection
+
+Users can choose from three transport services: ST, TMT, and KDMT.
+
+![Transport Selection](screenshots/transport-selection.jpeg)
+
+### 3. ST Bus Route Search
+
+Users can select their source and destination to search for available Maharashtra State Transport (ST) bus routes.
+
+![ST Route Search](screenshots/st-route-search.jpeg)
+
+### 4. ST Bus Journey Route
+
+Displays the available journey route and relevant stop information for the selected ST bus service.
+
+![ST Journey Route](screenshots/st-journey-route.jpeg)
+
+### 5. TMT Bus Route Search
+
+Users can search for available TMT bus routes by selecting their source and destination.
+
+![TMT Route Search](screenshots/tmt-route-search.jpeg)
+
+
+### 6. TMT Bus Journey Route
+
+Displays the selected TMT journey route and relevant stop information.
+
+![TMT Journey Route](screenshots/tmt-journey-route.jpeg)
+
+
+### 7. KDMT Bus Route Search
+
+Users can search for available KDMT bus routes by selecting their source and destination.
+
+![KDMT Route Search](screenshots/kdmt-route-search.jpeg)
+
+
+### 8. KDMT Bus Journey Route
+
+Displays the selected KDMT journey route and relevant stop information.
+
+![KDMT Journey Route](screenshots/kdmt-journey-route.jpeg)
+
+
+### 9. KDMT Admin Panel
+
+The KDMT Admin Panel provides an interface for managing KDMT route information.
+
+![KDMT Admin Panel](screenshots/kdmt-admin-panel.jpeg)
